@@ -1,0 +1,22 @@
+.btn {
+    padding: 8px 22px;     /* 8px arriba/abajo — 22px izquierda/derecha */
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.card {
+    width: 300px;            /* ancho solicitado */
+    border: 1px solid black; /* borde alrededor */
+    padding: 15px;           /* espacio interno */
+}
+
+.caja {
+    width: 300px;       /* Ancho de la caja (obligatorio para centrar) */
+    background: lightblue;
+    padding: 20px;
+    margin: 0 auto;     /* <-- ESTO la centra horizontalmente */
+    text-align: center;
+}
